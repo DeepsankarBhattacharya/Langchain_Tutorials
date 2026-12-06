@@ -54,6 +54,7 @@ feedback2="""After a month with the iPhone 17 Pro, my biggest frustration is the
 
 classifier_chain = prompt1 | model | parser1
 
+# conditinal chain 
 branch_chain=RunnableBranch(
     # (condition, if true the execute this chain)
     (lambda x:x.sentiment=='positive', prompt2 | model | parser2),
